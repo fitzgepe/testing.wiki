@@ -4,6 +4,6 @@
 
 [Test-page.md](Test-page.md)
 
-[graph.html](graph.html)
+[graph.html](graph)
 
-[editors.md](editors.html)
+[editors.md](editors)
