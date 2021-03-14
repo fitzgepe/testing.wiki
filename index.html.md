@@ -2,8 +2,8 @@
 
 
 
-[Test-page.md](Test-page.md)
+[Test-page](Test-page)
 
 [graph.html](graph)
 
-[editors.md](editors)
+[editors](editors)
